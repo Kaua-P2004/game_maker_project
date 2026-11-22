@@ -6,7 +6,7 @@ draw_set_halign(fa_left);
 draw_set_font(fnt_texto);
 
 draw_set_color(c_white);
-draw_text(40, 120, "SUA VIDA");
+draw_text(40, 120, "YOUR LIFE");
 
 // Fundo da barra
 draw_set_color(make_color_rgb(42, 48, 65));
@@ -32,7 +32,7 @@ draw_set_color(c_white);
 draw_text(room_width / 2, 20, global.last_action);
 draw_set_font(fnt_texto);
 draw_set_color(make_color_rgb(255, 215, 100));
-draw_text(room_width / 2, 70, "FASE " + string(global.current_selection + 1) + " / 3");
+draw_text(room_width / 2, 70, "LEVEL " + string(global.current_selection + 1) + " / 3");
 draw_set_color(c_white);
 draw_text(room_width / 2, 115, "SCORE: " + string(global.score));
 if (global.combo >= 3) {
@@ -122,4 +122,4 @@ else
 draw_set_halign(fa_left);
 draw_set_font(fnt_texto_pequeno);
 draw_set_color(make_color_rgb(205, 215, 235));
-draw_text(34, room_height - 34, "A / S: atacar   |   K / L: esquivar   |   ENTER: reiniciar   |   ESC: sair");
+draw_text(34, room_height - 34, "A / S: attack   |   K / L: dodge   |   ENTER: restart   |   ESC: exit");

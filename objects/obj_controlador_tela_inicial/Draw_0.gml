@@ -10,12 +10,12 @@ draw_text(ui_x, ui_y - 125, "Punch n'beat");
 
 draw_set_font(fnt_texto);
 draw_set_color(make_color_rgb(180, 220, 255));
-draw_text(ui_x, ui_y - 55, "LUTE NO RITMO. SOBREVIVA À LUTA.");
+draw_text(ui_x, ui_y - 55, "FIGHT TO THE BEAT.");
+draw_text(ui_x, ui_y - 35, "SURVIVE THE BATTLE.");
 
 draw_set_color(make_color_rgb(20, 24, 42));
 draw_roundrect(ui_x - button_width / 2, ui_y + 15, ui_x + button_width / 2, ui_y + 95, false);
 draw_set_color(c_white);
-draw_text(ui_x, ui_y + 38, "ENTER  -  COMEÇAR");
-draw_set_font(fnt_texto_pequeno);
-draw_set_color(make_color_rgb(210, 210, 225));
-draw_text(ui_x, ui_y + 125, "A / S: socos     K / L: esquivas");
+draw_text(ui_x, ui_y + 38, "ENTER – START");
+
+
