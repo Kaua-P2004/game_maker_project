@@ -80,7 +80,7 @@ function verificar_precisao_1(_queue) {
 				
 				combat_hit_enemy(22, 25);
 				
-				//show_debug_message("BOM");
+				//show_debug_message("GOOD");
 			
 			} else if ((global.judgement_line_y - inst.y >= 0 && global.judgement_line_y - inst.y < 150) || (inst.y - global.judgement_line_y >= 0 && inst.y - global.judgement_line_y < 80)) {
 			
@@ -90,7 +90,7 @@ function verificar_precisao_1(_queue) {
 				
 				combat_hit_enemy(34, 50);
 				
-				//show_debug_message("PERFEITO");
+				//show_debug_message("PERFECT");
 			
 			
 			} else if ((global.judgement_line_y - inst.y > 220 && global.judgement_line_y - inst.y < 300)|| inst.y - global.judgement_line_y > 100) {
@@ -101,10 +101,10 @@ function verificar_precisao_1(_queue) {
 				//instance_destroy(inst);
 				
 				global.combo = 0;
-				global.last_action = "ERROU! -" + "12 VIDA";
+				global.last_action = "MISS! -" + "12 HEALTH";
 				combat_damage_player(12);
 				
-				//show_debug_message("ERROU");
+				//show_debug_message("MISS");
 			}
 
 		}
@@ -125,7 +125,7 @@ function verificar_precisao_2(_queue) {
 				
 				combat_hit_enemy(34, 50);
 				
-				//show_debug_message("SUSTENTADA PERFEITA");
+				//show_debug_message("PERFECT HOLD");
 			}
 		}
 	}

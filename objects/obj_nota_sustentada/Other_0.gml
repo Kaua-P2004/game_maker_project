@@ -18,7 +18,7 @@ switch (pos) {
 }
 
 global.combo = 0;
-global.last_action = "NOTA PERDIDA! -12 VIDA";
+global.last_action = "MISSED NOTE! -12 HEALTH";
 combat_damage_player(12);
 
 instance_destroy();

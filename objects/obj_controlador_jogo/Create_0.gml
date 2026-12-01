@@ -2,7 +2,7 @@
 global.judgement_line_y = 680;
 
 global.player_move = "idle";
-global.last_action = "Prepare-se!";
+global.last_action = "Get ready!";
 global.player_hp = 100;
 global.enemy_hp = 0;
 global.enemy_max_hp = 0;
@@ -22,9 +22,9 @@ sprite_dodge_right = spr_jogador_esquiva_direita;
 enemy_sprite_ids = [spr_inimigo_rival, spr_inimigo_campeao, spr_inimigo_sombra];
 enemy_attack_right_ids = [spr_inimigo_rival_ataque_direita, spr_inimigo_campeao_ataque_direita, spr_inimigo_sombra_ataque_direita];
 enemy_attack_left_ids = [spr_inimigo_rival_ataque_esquerda, spr_inimigo_campeao_ataque_esquerda, spr_inimigo_sombra_ataque_esquerda];
-enemy_names = ["Rival", "Campeão", "Sombra"];
+enemy_names = ["Rival", "Champion", "Shadow"];
 
-key_names = ["A - Soco", "S - Direto", "K - Esquiva E", "L - Esquiva D"];
+key_names = ["A - Jab", "S - Straight", "K - Dodge Left", "L - Dodge Right"];
 
 global.combo = 0;
 global.max_combo = 0;

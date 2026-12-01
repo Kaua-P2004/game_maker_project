@@ -117,7 +117,7 @@ if (sprite_exists(sprite_to_draw)) {
 	draw_sprite_ext(sprite_to_draw, 0, sprite_draw_x, sprite_draw_y, fighter_scale, fighter_scale, 0, c_white, 1);
 }
 else
-    draw_text(fighter_x, fighter_y, "Imagem ausente");
+    draw_text(fighter_x, fighter_y, "Missing image");
 
 draw_set_halign(fa_left);
 draw_set_font(fnt_texto_pequeno);
