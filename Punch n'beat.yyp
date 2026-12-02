@@ -36,7 +36,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"Punch n'beat",
   "resources":[
@@ -56,12 +56,10 @@
     {"id":{"name":"obj_nota_sustentada","path":"objects/obj_nota_sustentada/obj_nota_sustentada.yy",},},
     {"id":{"name":"obj_nota","path":"objects/obj_nota/obj_nota.yy",},},
     {"id":{"name":"obj_seletor_musica","path":"objects/obj_seletor_musica/obj_seletor_musica.yy",},},
-    {"id":{"name":"obj_tutorial","path":"objects/obj_tutorial/obj_tutorial.yy",},},
     {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"id":{"name":"rm_resultado","path":"rooms/rm_resultado/rm_resultado.yy",},},
     {"id":{"name":"rm_selecao_musica","path":"rooms/rm_selecao_musica/rm_selecao_musica.yy",},},
     {"id":{"name":"rm_tela_inicial","path":"rooms/rm_tela_inicial/rm_tela_inicial.yy",},},
-    {"id":{"name":"rm_tutorial","path":"rooms/rm_tutorial/rm_tutorial.yy",},},
     {"id":{"name":"verificar_precisao","path":"scripts/verificar_precisao/verificar_precisao.yy",},},
     {"id":{"name":"snd_desordem","path":"sounds/snd_desordem/snd_desordem.yy",},},
     {"id":{"name":"snd_passo_final","path":"sounds/snd_passo_final/snd_passo_final.yy",},},
@@ -97,7 +95,6 @@
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_tela_inicial","path":"rooms/rm_tela_inicial/rm_tela_inicial.yy",},},
     {"roomId":{"name":"rm_selecao_musica","path":"rooms/rm_selecao_musica/rm_selecao_musica.yy",},},
-    {"roomId":{"name":"rm_tutorial","path":"rooms/rm_tutorial/rm_tutorial.yy",},},
     {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"roomId":{"name":"rm_resultado","path":"rooms/rm_resultado/rm_resultado.yy",},},
   ],

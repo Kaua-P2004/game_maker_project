@@ -29,5 +29,5 @@ else
 	draw_text(room_width/2, 445, "DEFEAT THE ENEMY TO UNLOCK THE NEXT LEVEL.");
 
 draw_set_font(fnt_texto);
-draw_text(room_width/2, 535, "ENTER – RETRY THIS LEVEL OR CHOOSE ANOTHER");
+draw_text(room_width/2, 535, "ENTER - RETRY THIS LEVEL OR CHOOSE ANOTHER");
 draw_text(room_width/2, 575, "ESC - BACK TO MENU");

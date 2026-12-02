@@ -65,12 +65,11 @@ draw_rectangle(enemy_x - 111, 251, enemy_x - 111 + 222 * global.enemy_hp / globa
 
 draw_set_color(make_color_rgb(255, 255, 255));
 draw_line(0, global.judgement_line_y, room_width, global.judgement_line_y);
+draw_set_font(fnt_texto_pequeno);
 for (var i = 1; i <= 4; i++) {
 	var lane_x = i * 278;
 	draw_set_color(make_color_rgb(75, 91, 125));
 	draw_rectangle(lane_x - 104, global.judgement_line_y - 10, lane_x + 104, global.judgement_line_y + 5, false);
-	draw_set_color(c_white);
-	draw_text(lane_x, global.judgement_line_y + 12, key_names[i-1]);
 }
 
 var sprite_to_draw = sprite_idle;
@@ -118,6 +117,14 @@ if (sprite_exists(sprite_to_draw)) {
 }
 else
     draw_text(fighter_x, fighter_y, "Missing image");
+
+draw_set_halign(fa_center);
+draw_set_font(fnt_texto_pequeno);
+draw_set_color(c_white);
+for (var i = 1; i <= 4; i++) {
+	var lane_x = i * 278;
+	draw_text(lane_x, global.judgement_line_y - 40, key_names[i-1]);
+}
 
 draw_set_halign(fa_left);
 draw_set_font(fnt_texto_pequeno);
